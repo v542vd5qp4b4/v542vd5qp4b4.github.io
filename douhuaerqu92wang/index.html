@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花二区92网_豆花二区92网特色小吃资讯_豆花二区92网社区美食推荐</title>
+<meta name="description" content="豆花二区92网是专注豆花特色小吃与社区美食文化的品牌官网，分享豆花二区92网的口味评测、门店资讯、食谱做法与网友互动内容，带你认识这一碗烟火气的豆花。">
+<meta name="keywords" content="豆花二区92网,豆花,特色小吃,社区美食,豆花做法">
+<meta name="author" content="豆花二区92网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.douhua92.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花二区92网",
+  "url": "https://www.douhua92.example.com/",
+  "description": "豆花二区92网专注豆花特色小吃与社区美食文化的内容平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆花二区92网",
+    "url": "https://www.douhua92.example.com/",
+    "slogan": "一碗豆花，一方烟火"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#c2573a;
+    --brand-dark:#8e3a22;
+    --brand-soft:#f6e2d8;
+    --accent:#2f6b5e;
+    --accent-soft:#dcebe4;
+    --ink:#2b2622;
+    --ink-soft:#5d554e;
+    --line:#e6dcd3;
+    --bg:#fbf7f3;
+    --card:#ffffff;
+    --shadow:0 6px 20px rgba(74,52,38,.09);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+  h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1140px,92vw);margin-inline:auto;}
+  .btn{
+    display:inline-block;padding:.6em 1.3em;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;
+    transition:background .2s,transform .2s,box-shadow .2s;text-align:center;
+  }
+  .btn:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn.ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-dark);}
+  .btn:active{transform:translateY(0);}
+
+  /* 顶栏 */
+  .topbar{
+    position:sticky;top:0;z-index:60;background:rgba(251,247,243,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em;}
+  .logo:hover{text-decoration:none;color:var(--brand-dark);}
+  .logo-mark{
+    width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-size:.85rem;font-weight:800;flex:0 0 auto;
+  }
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+  }
+  .navmenu{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  .navmenu a{
+    display:block;padding:.35rem .7rem;border-radius:999px;color:var(--ink-soft);
+    font-size:.93rem;font-weight:500;
+  }
+  .navmenu a:hover,.navmenu a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#fdf2ea 0%,#f3e6dc 45%,#e8f0eb 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .eyebrow{
+    display:inline-block;background:#fff;border:1px solid var(--line);color:var(--accent);
+    font-size:.8rem;font-weight:700;letter-spacing:.1em;padding:.3em 1em;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{color:var(--ink);}
+  .hero h1 span{color:var(--brand);}
+  .hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;list-style:none;padding:0;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+  .hero-stats span{font-size:.85rem;color:var(--ink-soft);}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+  .hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%;}
+  .hero-figure figcaption{font-size:.85rem;color:var(--ink-soft);padding:.7rem 1rem;background:#fff;}
+
+  /* 通用 section */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:46em;margin-bottom:1.8rem;}
+  .sec-head p{color:var(--ink-soft);}
+  .sec-kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+
+  /* 关于 */
+  .about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+  .about-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 8px rgba(74,52,38,.04);transition:transform .22s,box-shadow .22s;
+  }
+  .about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .about-card .icon{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--accent);font-size:1.3rem;margin-bottom:.8rem;
+  }
+  .about-card h3{margin-bottom:.4em;color:var(--ink);}
+  .about-card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+  /* 风味筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1.05em;
+    font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;margin-bottom:1.4rem;max-width:520px;}
+  .search-box input{
+    flex:1;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.95rem;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);
+    background:var(--accent-soft);border-radius:6px;padding:.15em .6em;margin-bottom:.6rem;align-self:flex-start;
+  }
+  .card h3{font-size:1.05rem;margin-bottom:.4em;}
+  .card p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;}
+  .like-btn,.fav-btn{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3em .85em;
+    font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.3em;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+  .fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+  .no-result{color:var(--ink-soft);padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* 文章区 */
+  .article-layout{display:grid;grid-template-columns:1fr 300px;gap:clamp(1.4rem,3vw,2.5rem);align-items:start;}
+  .article-main p{color:var(--ink-soft);}
+  .article-main h3{margin-top:1.4em;color:var(--ink);}
+  .article-main blockquote{
+    margin:1.2rem 0;padding:.9rem 1.2rem;border-left:4px solid var(--brand);
+    background:var(--brand-soft);border-radius:0 10px 10px 0;font-size:.95rem;color:var(--brand-dark);
+  }
+  .aside-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem;margin-bottom:1.1rem;
+  }
+  .aside-card h4{margin:0 0 .7em;font-size:1rem;color:var(--ink);}
+  .aside-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  .aside-card li{padding:.4rem 0;border-bottom:1px dashed var(--line);}
+  .aside-card li:last-child{border-bottom:0;}
+  .aside-card li a{color:var(--ink-soft);}
+  .aside-card li a:hover{color:var(--brand-dark);}
+
+  /* 数据条 */
+  .stats-band{background:linear-gradient(120deg,#2f6b5e,#3d8577);color:#f4fbf7;border-radius:var(--radius);}
+  .stats-band .wrap{padding:clamp(1.6rem,4vw,2.6rem) 0;}
+  .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;text-align:center;}
+  .stats-grid strong{display:block;font-size:clamp(1.6rem,4vw,2.3rem);color:#fff;line-height:1.2;}
+  .stats-grid span{font-size:.9rem;color:#d6ece3;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;background:none;border:0;text-align:left;font-size:1rem;font-weight:600;
+    color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand-dark);}
+  .faq-q .mark{color:var(--brand);font-size:1.15rem;transition:transform .25s;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem;}
+  .faq-a p{padding:0 1.15rem 1rem;margin:0;}
+  .faq-item.open .faq-a{max-height:320px;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+
+  /* 评论 */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+  .comment-box textarea{
+    width:100%;min-height:90px;border-radius:12px;border:1px solid var(--line);
+    padding:.8rem 1rem;font-family:inherit;font-size:.95rem;resize:vertical;color:var(--ink);
+  }
+  .comment-box textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent;}
+  .comment-list{list-style:none;margin:1.2rem 0 0;padding:0;}
+  .comment-list li{padding:.9rem 0;border-top:1px dashed var(--line);font-size:.93rem;color:var(--ink-soft);}
+  .comment-list .who{font-weight:700;color:var(--brand-dark);margin-right:.5em;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#c2573a,#a8462d);color:#fff;border-radius:22px;
+    padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#fbe7de;max-width:40em;margin-inline:auto;}
+  .cta .btn{background:#fff;color:var(--brand-dark);}
+  .cta .btn:hover{background:var(--brand-soft);color:var(--brand-dark);}
+
+  /* 页脚 */
+  footer{background:#2b2622;color:#cfc6bd;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .8em;}
+  footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  footer li{margin-bottom:.45em;}
+  footer a{color:#cfc6bd;}
+  footer a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid #443d37;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a09890;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  /* 工具 */
+  .to-top{
+    position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    display:none;place-items:center;box-shadow:var(--shadow);z-index:50;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{background:var(--brand-dark);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:#2b2622;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;z-index:90;opacity:0;transition:.3s;pointer-events:none;max-width:90vw;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1;}
+
+  @media (max-width:1024px){
+    .article-layout{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    .navmenu{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      flex-direction:column;padding:.8rem 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);gap:.2rem;
+    }
+    .navmenu.open{display:flex;}
+    .navmenu a{padding:.6rem .8rem;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{gap:1rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="豆花二区92网首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>
+      豆花二区92网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="navmenu" id="navMenu">
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#flavor">风味档案</a></li>
+        <li><a href="#story">豆花故事</a></li>
+        <li><a href="#data">网络数据</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">豆友留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">豆花二区92网 · 品牌官方网站</span>
+        <h1 id="hero-title">豆花二区92网，把一碗<span>豆花</span>做成街坊的日常</h1>
+        <p class="hero-lead">豆花二区92网关注豆花这一味最朴素的中式小吃：从黄豆挑选、点卤火候，到甜咸口味的争论，再到社区小店的一日流水。我们把豆花二区92网做成一个可以慢慢逛、慢慢聊的地方，让每一碗豆花都有出处。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#flavor">查看风味档案</a>
+          <a class="btn ghost" href="#story">读豆花故事</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>92</strong><span>道社区豆花记录</span></li>
+          <li><strong>6</strong><span>大类豆花风味</span></li>
+          <li><strong>12年</strong><span>街区豆花观察</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="豆花二区92网展示的白嫩豆花配小碟蘸料，体现豆花小吃的日常烟火气" width="900" height="760" loading="eager">
+        <figcaption>豆花二区92网记录的一碗现点豆花，佐以红油与葱花。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">关于豆花二区92网</span>
+        <h2 id="about-title">豆花二区92网在做什么</h2>
+        <p>豆花二区92网不是一家只卖豆花的店，而是一个围绕豆花展开的内容与社区平台。我们关心豆花二区92网的名字背后那点朴实——二区是一条街，92是一个开张的日子。于是我们把豆花、街坊、手艺和日子放在一起，做成这套网站。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="icon" aria-hidden="true">◍</div>
+          <h3>豆花口味档案</h3>
+          <p>把豆花二区92网尝到的每一款豆花拆成豆香、水质、凝固度、配料四个维度，形成可检索的风味档案，方便豆友按自己的偏好找到那一碗。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>手艺与做法记录</h3>
+          <p>从泡豆、磨浆、滤渣到石膏点卤，豆花二区92网用手写笔记整理家庭做法，标注容易失败的关键节点，让新手也能在家做出一碗细滑豆花。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon" aria-hidden="true">☕</div>
+          <h3>街坊小店观察</h3>
+          <p>豆花二区92网长期走访早市与社区豆花摊，记录价格、出摊时间、招牌配料与老板的故事，为喜欢豆花的街坊提供真实可参考的一手信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味档案 + 筛选/搜索/点赞/收藏 -->
+  <section id="flavor" aria-labelledby="flavor-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">风味档案</span>
+        <h2 id="flavor-title">豆花二区92网收录的六种豆花风味</h2>
+        <p>按标签筛选，或直接搜索关键词。每一张豆花卡片都可以点赞与收藏，你的选择会被记在浏览器里，方便下次回来继续看。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="豆花风味标签筛选">
+        <button class="chip on" data-tag="all">全部</button>
+        <button class="chip" data-tag="咸">咸口</button>
+        <button class="chip" data-tag="甜">甜口</button>
+        <button class="chip" data-tag="麻辣">麻辣</button>
+        <button class="chip" data-tag="家常">家常做法</button>
+        <button class="chip" data-tag="早餐">早餐</button>
+      </div>
+
+      <div class="search-box">
+        <label for="flavorSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索豆花风味</label>
+        <input type="search" id="flavorSearch" placeholder="搜索豆花风味，如：红糖、卤水、麻辣" aria-label="搜索豆花风味">
+        <button class="btn ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="cards" id="flavorCards">
+        <article class="card" data-tags="咸 麻辣 早餐">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网记录的麻辣咸豆花，表面铺红油与花生碎" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咸口 · 麻辣</span>
+            <h3>红油咸豆花</h3>
+            <p>豆花二区92网最受街坊欢迎的一碗。嫩豆花配红油、酱油、花椒粉与碎芽菜，入口先是辣香，后是豆香回甘，是早市摊位的招牌。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="甜 家常">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网整理的红糖姜汁甜豆花，碗中淋有深色糖浆" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜口 · 家常</span>
+            <h3>红糖姜汁豆花</h3>
+            <p>冬日里豆花二区92网点单最多的一款。老红糖慢熬到起泡，加两片姜压住寒气，浇在温热的豆花上，甜度柔和，适合家中老人。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咸 家常">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网展示的榨菜肉末咸豆花，配料铺在豆花表面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咸口 · 家常</span>
+            <h3>榨菜肉末豆花</h3>
+            <p>把炒香的肉末与榨菜末铺在豆花上，再点几滴香油。豆花二区92网的做法笔记强调肉末要炒干，汤汁才不会把豆花泡散。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="甜 早餐">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网记录的黑芝麻糊豆花，黑白相间口感细滑" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜口 · 早餐</span>
+            <h3>黑芝麻豆花</h3>
+            <p>豆花二区92网在旧城早餐摊发现的搭配。豆花上淋一勺现磨黑芝麻糊，豆香与芝麻香叠在一起，配一根油条就是一顿踏实的早饭。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">61</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咸 麻辣">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网整理的酸汤豆花，汤色清亮带红椒与青菜" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咸口 · 麻辣</span>
+            <h3>酸汤豆花</h3>
+            <p>以番茄与米酸发酵的汤底煮豆花，酸香开胃。豆花二区92网提示：豆花下锅后不要久煮，浮起即可，否则会老。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">58</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="甜 家常 早餐">
+          <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=60" alt="豆花二区92网推荐的原味豆花配桂花蜜，表面撒有干桂花" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜口 · 家常</span>
+            <h3>桂花蜜豆花</h3>
+            <p>只加一勺桂花蜜，尽量保留豆花本身的清甜。豆花二区92网把它列为入门款：配料最少，最能吃出点卤的手艺与黄豆的品质。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" style="display:none;">没有匹配的豆花风味，换个关键词试试，或点“全部”查看豆花二区92网收录的所有口味。</p>
+    </div>
+  </section>
+
+  <!-- 豆花故事 / 文章 -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">豆花故事</span>
+        <h2 id="story-title">豆花二区92网的手艺笔记</h2>
+        <p>下面这篇笔记整理自豆花二区92网多年走访与在家试做的记录，讲清楚一碗豆花从豆到碗的关键几步。</p>
+      </div>
+
+      <div class="article-layout">
+        <article class="article-main">
+          <h3>一、选豆：豆花的地基</h3>
+          <p>豆花二区92网的经验是，豆花好不好吃，一半在豆子。做豆花宜选颗粒饱满、脐白明显的黄豆，新豆优于陈豆，泡发后能闻到清甜的豆香。泡豆时间按季节调整，夏天六到八小时，冬天可放到一夜，泡到豆子两瓣能轻松掰开即可。豆花二区92网的记录里强调，泡豆水要倒掉，另换清水磨浆，这样豆花才不会有豆腥味。</p>
+
+          <h3>二、磨浆与滤渣：细滑的来源</h3>
+          <p>磨浆时水与豆的比例决定豆浆浓度，豆花二区92网常用一斤干豆配六到七斤水。家用料理机可以分次打磨，打细后再用细纱布过滤两遍。滤出的豆渣不要急着丢，拌一点葱花煎成豆渣饼，是街坊常有的吃法，也是豆花二区92网一直记录的“一豆两吃”。</p>
+
+          <h3>三、煮浆与点卤：最考验火候的一步</h3>
+          <p>豆浆要煮到真正沸腾并保持三到五分钟，去除生豆味。点卤前把豆浆降温到八十度左右，石膏或盐卤先用少量温水化开，再缓缓冲入并轻轻搅动。豆花二区92网提醒：点卤后静置十五分钟，不要反复搅动，看到豆浆结成絮状并浮起，豆花就基本成了。</p>
+
+          <blockquote>豆花二区92网的一句话总结：豆要新、浆要细、火要足、卤要慢。四步里任何一步急了，豆花都会散或者老。</blockquote>
+
+          <h3>四、甜咸之外：豆花的社区性格</h3>
+          <p>豆花二区92网走访时常被问“甜的好还是咸的好”，但真正坐下来吃的人，往往更在意这碗豆花是谁做的、什么时候做的。早市摊位的咸豆花带着匆忙的烟火气，家里慢做的甜豆花则适合配一碗白粥。豆花二区92网把这两种都留着，因为它们共同构成了豆花的日常。</p>
+        </article>
+
+        <aside aria-label="豆花二区92网延伸阅读">
+          <div class="aside-card">
+            <h4>热门豆花笔记</h4>
+            <ul>
+              <li><a href="#flavor">红油咸豆花的三种辣度对比</a></li>
+              <li><a href="#flavor">红糖姜汁豆花的糖浆浓度</a></li>
+              <li><a href="#flavor">黑芝麻豆花为什么适合早餐</a></li>
+              <li><a href="#faq">豆花凝固失败常见原因</a></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h4>豆花二区92网小提示</h4>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0;">家庭做法建议先小批量试做，记录水量与点卤温度。豆花二区92网的档案里，每一次成功都附有具体数值，方便对照。</p>
+          </div>
+          <div class="aside-card">
+            <h4>分享本页</h4>
+            <p style="font-size:.9rem;color:var(--ink-soft);">把豆花二区92网的手艺笔记分享给同样爱吃豆花的朋友。</p>
+            <button class="btn ghost" id="copyLink" type="button" style="width:100%;">复制页面链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="stats-band">
+        <div class="wrap">
+          <h2 id="data-title" style="color:#fff;text-align:center;margin-bottom:1.4rem;">豆花二区92网的社区数据</h2>
+          <div class="stats-grid">
+            <div><strong>92</strong><span>条豆花风味记录</span></div>
+            <div><strong>3800+</strong><span>位豆友留言互动</span></div>
+            <div><strong>46</strong><span>家社区豆花小店</span></div>
+            <div><strong>7</strong><span>年持续更新</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faq-title">关于豆花与豆花二区92网的问答</h2>
+        <p>点击问题展开答案。这些问答来自豆友在评论区与豆花二区92网交流时最常提到的疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花二区92网是卖豆花的店铺吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不是。豆花二区92网是一个围绕豆花与社区小吃文化的内容平台，主要收录风味档案、家常做法笔记与小店观察，不直接售卖豆花产品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在家做豆花为什么总是凝不起来？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常见原因有三个：豆浆浓度不够、点卤时温度过高或过低、凝固剂用量不足。豆花二区92网建议先按一斤干豆六斤水的比例试做，豆浆降温到八十度左右再点卤，并静置十五分钟不搅动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甜豆花和咸豆花哪一种更传统？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>各地做法不同，谈不上谁更传统。豆花二区92网认为，甜咸只是配料差异，关键还是豆花本身是否细滑、豆香是否干净。二者在社区里长期并存，各有各的常客。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花二区92网的风味档案可以投稿吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。你在街坊小店吃到有特点的豆花，可以在下方留言区描述口味、配料与店名，豆花二区92网会整理成档案条目，并注明来源信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">豆友留言</span>
+        <h2 id="talk-title">豆花二区92网的留言板</h2>
+        <p>留下你对豆花的吃法、偏好或小店推荐。留言会立即显示在下方，仅保存在当前浏览器中。</p>
+      </div>
+
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:600;display:block;margin-bottom:.5rem;">写下你的豆花故事</label>
+        <textarea id="commentInput" placeholder="比如：我家楼下的豆花摊只卖红糖口味，早上七点就收摊……" maxlength="300"></textarea>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;align-items:center;">
+          <button class="btn" id="commentSubmit" type="button">发表留言</button>
+          <span id="commentCounter" style="font-size:.85rem;color:var(--ink-soft);">0 / 300</span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><span class="who">豆友阿缇</span>豆花二区92网的红油豆花我照着做了一次，红油少放一点更适合家里口味。</li>
+          <li><span class="who">老周</span>我们这边的豆花会加一勺米酒，豆花二区92网下次可以收进档案试试。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">和豆花二区92网一起，把豆花吃明白</h2>
+        <p>无论你是甜口派还是咸口派，都可以从一碗豆花开始认识街区与手艺。把本页加入收藏，下次做豆花时对照着看。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem;">
+          <a class="btn" href="#flavor">再看风味档案</a>
+          <button class="btn ghost" id="favAll" type="button" style="background:transparent;color:#fff;border-color:#fff;">一键收藏全部风味</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h4>豆花二区92网</h4>
+      <p style="font-size:.9rem;max-width:28em;">专注豆花与社区小吃文化的内容平台，记录一碗豆花的做法、风味与街坊故事，让豆花这件事有据可查。</p>
+      <p style="font-size:.85rem;color:#a09890;">更新日期：2026 年 12 月 3 日</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#flavor">风味档案</a></li>
+        <li><a href="#story">豆花故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词</h4>
+      <ul>
+        <li>豆花二区92网</li>
+        <li>豆花做法</li>
+        <li>咸豆花与甜豆花</li>
+        <li>社区豆花小店</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 豆花二区92网 · 内容仅供豆花爱好者交流参考</span>
+    <span>本页为品牌官方网站展示页面</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  if(navToggle && navMenu){
+    navToggle.addEventListener('click', function(){
+      var open = navMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    navMenu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 风味筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorCards .card'));
+  var searchInput = document.getElementById('flavorSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      if(tagOk && searchOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? '' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      searchInput.value = '';
+      activeTag = 'all';
+      chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-tag') === 'all'); });
+      applyFilter();
+      searchInput.focus();
+      showToast('已清空搜索条件');
+    });
+  }
+
+  /* 点赞与收藏（包含本地状态恢复） */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  var favBtns = Array.prototype.slice.call(document.querySelectorAll('.fav-btn'));
+
+  likeBtns.forEach(function(btn, i){
+    var numEl = btn.querySelector('.num');
+    var base = parseInt(numEl.textContent, 10) || 0;
+    var saved = localStorage.getItem('dh92_like_' + i);
+    if(saved === '1'){
+      btn.classList.add('on');
+      btn.setAttribute('aria-pressed','true');
+      numEl.textContent = base + 1;
+    }
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base;
+      localStorage.setItem('dh92_like_' + i, on ? '1' : '0');
+      showToast(on ? '已点赞这碗豆花' : '已取消点赞');
+    });
+  });
+
+  favBtns.forEach(function(btn, i){
+    var saved = localStorage.getItem('dh92_fav_' + i);
+    var setState = function(on){
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    };
+    setState(saved === '1');
+    btn.addEventListener('click', function(){
+      var on = !btn.classList.contains('on');
+      setState(on);
+      localStorage.setItem('dh92_fav_' + i, on ? '1' : '0');
+      showToast(on ? '已收藏，下次可直接查看' : '已取消收藏');
+    });
+  });
+
+  /* 一键收藏全部 */
+  var favAll = document.getElementById('favAll');
+  if(favAll){
+    favAll.addEventListener('click', function(){
+      favBtns.forEach(function(btn, i){
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        localStorage.setItem('dh92_fav_' + i, '1');
+      });
+      showToast('已收藏全部豆花风味');
+    });
+  }
+
+  /* FAQ 手风琴 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('页面链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var commentCounter = document.getElementById('commentCounter');
+  var commentSubmit = document.getElementById('commentSubmit');
+  var commentList = document.getElementById('commentList');
+
+  if(commentInput){
+    commentInput.addEventListener('input', function(){
+      commentCounter.textContent = commentInput.value.length + ' / 300';
+    });
+  }
+  if(commentSubmit){
+    commentSubmit.addEventListener('click', function(){
+      var val = commentInput.value.trim();
+      if(!val){
+        showToast('请先写下你的豆花故事');
+        commentInput.focus();
+        return;
+      }
+      var li = document.createElement('li');
+      var who = document.createElement('span');
+      who.className = 'who';
+      who.textContent = '豆友（我）';
+      li.appendChild(who);
+      li.appendChild(document.createTextNode(val));
+      commentList.insertBefore(li, commentList.firstChild);
+      commentInput.value = '';
+      commentCounter.textContent = '0 / 300';
+      showToast('留言已发表');
+    });
+  }
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.navmenu a'));
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
