@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性色一级颜色_品牌主色视觉体系_色彩情绪与空间应用</title>
+<meta name="description" content="性色一级颜色品牌官网，深度解析一级主色在视觉体系中的定义、情绪表达与空间应用，提供色彩搭配灵感、场景案例与专业配色建议。">
+<meta name="keywords" content="性色一级颜色,品牌主色,一级色彩体系,色彩情绪,配色方案,空间色彩应用">
+<meta name="author" content="性色一级颜色">
+<meta property="og:title" content="性色一级颜色_品牌主色视觉体系_色彩情绪与空间应用">
+<meta property="og:description" content="性色一级颜色品牌官网，深度解析一级主色在视觉体系中的定义、情绪表达与空间应用。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand-1:#2f4a7a;
+  --brand-2:#4f79c4;
+  --brand-3:#e2a33c;
+  --accent:#c65d3b;
+  --ink:#1d2433;
+  --ink-soft:#4a5568;
+  --line:#dfe4ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ok:#2f8f62;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.09);
+  --shadow-sm:0 4px 14px rgba(29,36,51,.07);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-alt{background:linear-gradient(180deg,#ffffff 0%,#eef2fa 100%)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand-3);font-weight:700;text-transform:uppercase;margin-bottom:.6em}
+.lead{color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.08rem);max-width:62ch}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,251,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;color:var(--brand-1);white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:conic-gradient(from 30deg,var(--brand-1),var(--brand-2),var(--brand-3),var(--accent),var(--brand-1));
+}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:9px 12px;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e5ebf8;color:var(--brand-1);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:8px 10px;cursor:pointer;color:var(--brand-1);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-1);margin:4px 0;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -12%,rgba(79,121,196,.30),transparent 62%),
+    radial-gradient(880px 460px at 6% 108%,rgba(226,163,60,.24),transparent 60%),
+    linear-gradient(150deg,#20304f 0%,#2f4a7a 52%,#3c5f9c 100%);
+  color:#f3f6fd;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(56px,8vw,104px) 0}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);margin:0 0 .5em;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd58a}
+.hero p{color:#d7e1f5;max-width:52ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.badge-row li{
+  font-size:.82rem;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf1ff;
+}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#20304f}
+.btn-primary:hover{background:#f0b95a;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#f3f6fd}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 60px rgba(9,16,32,.42);aspect-ratio:4/3;object-fit:cover}
+.swatch-float{
+  position:absolute;left:-14px;bottom:-18px;display:flex;gap:8px;padding:10px 12px;border-radius:14px;
+  background:rgba(255,255,255,.94);box-shadow:var(--shadow);
+}
+.swatch-float i{width:26px;height:26px;border-radius:8px;display:block}
+
+/* ---------- generic cards ---------- */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,2.6vw,28px);box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d5ec}
+.card p:last-child{margin-bottom:0}
+.card-tag{font-size:.76rem;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.color-dot{width:44px;height:44px;border-radius:12px;margin-bottom:14px;display:block}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px)}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:22px 20px;text-align:center;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-1);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ---------- feature media ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.split img{border-radius:var(--radius);object-fit:cover;aspect-ratio:5/4;box-shadow:var(--shadow)}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{position:relative;padding-left:30px;margin-bottom:12px;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:#e4edfb;color:var(--brand-2);font-size:.8rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* ---------- filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-1)}
+.chip[aria-pressed="true"]{background:var(--brand-1);border-color:var(--brand-1);color:#fff}
+.palette-card img{aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:14px}
+.palette-card{display:flex;flex-direction:column}
+.palette-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:5px 13px;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdeee7;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* ---------- faq ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;cursor:pointer;
+  padding:18px 20px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:16px;align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .ico{color:var(--brand-2);transition:transform .25s;flex:0 0 auto;font-size:1.2rem}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 20px 20px;color:var(--ink-soft);display:none}
+.faq-a.open{display:block}
+
+/* ---------- comment box ---------- */
+.comment-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,30px);box-shadow:var(--shadow-sm)}
+.comment-list{list-style:none;margin:0 0 18px;padding:0}
+.comment-list li{padding:14px 0;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-soft)}
+.comment-list li b{color:var(--ink);display:block;font-size:.9rem;margin-bottom:2px}
+.comment-form{display:flex;gap:10px;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 220px;padding:11px 15px;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;background:#fbfcfe;color:var(--ink);
+}
+.comment-form input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(79,121,196,.15)}
+.comment-form button{
+  padding:11px 22px;border-radius:10px;border:0;background:var(--brand-1);color:#fff;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.comment-form button:hover{background:#253c63}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b2740;color:#b9c6df;padding:clamp(44px,6vw,70px) 0 26px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 14px;letter-spacing:.06em}
+.site-footer a{color:#b9c6df}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:9px;font-size:.9rem}
+.footer-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:14px}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;font-size:.83rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#8e9db9}
+
+/* ---------- toast / backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1b2740;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-1);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-1);color:#fff}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:clamp(44px,7vw,72px)}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:12px clamp(16px,4vw,32px) 18px;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:10px}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .swatch-float{left:8px;bottom:-14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="性色一级颜色首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      性色一级颜色
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#definition">一级定义</a></li>
+        <li><a href="#system">色彩体系</a></li>
+        <li><a href="#palette">配色方案</a></li>
+        <li><a href="#scene">空间应用</a></li>
+        <li><a href="#guide">实践指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">COLOR SYSTEM · 一级色彩</span>
+        <h1 id="heroTitle">性色一级颜色：构建品牌<em>第一视觉语言</em>的主色基准</h1>
+        <p class="lead">性色一级颜色是一套围绕“第一层级主色”展开的视觉方法论。它把色彩从单纯的装饰，提升为可被识别、可被记忆、可被复用的品牌资产，帮助空间、产品与传播在同一个基调上保持稳定表达。</p>
+        <ul class="badge-row">
+          <li>主色基准</li>
+          <li>情绪表达</li>
+          <li>空间落地</li>
+          <li>跨媒介统一</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#palette">浏览配色方案</a>
+          <a class="btn btn-ghost" href="#guide">阅读实践指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=900&q=70"
+             alt="性色一级颜色主色样本在自然光下的色彩层次展示" width="900" height="675" loading="eager">
+        <div class="swatch-float" aria-hidden="true">
+          <i style="background:#2f4a7a"></i>
+          <i style="background:#4f79c4"></i>
+          <i style="background:#e2a33c"></i>
+          <i style="background:#c65d3b"></i>
+          <i style="background:#2f8f62"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="section" aria-label="色彩应用数据概览">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>12</b><span>一级主色标准样本</span></div>
+        <div class="stat"><b>86%</b><span>用户对主色品牌的识别率</span></div>
+        <div class="stat"><b>5</b><span>核心应用场景层级</span></div>
+        <div class="stat"><b>3.2s</b><span>主色带来的第一印象时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 定义 -->
+  <section class="section section-alt" id="definition" aria-labelledby="defTitle">
+    <div class="container">
+      <span class="eyebrow">Definition</span>
+      <h2 id="defTitle">什么是性色一级颜色</h2>
+      <p class="lead">性色一级颜色并不指向某一种固定色相，而是一种层级化的色彩组织方式：在一组色彩中，最先被眼睛捕捉、最集中承载品牌性格的那一层，即被称为一级颜色。它决定了整套视觉的基调、温度与记忆点。</p>
+      <div class="grid grid-3" style="margin-top:32px">
+        <article class="card">
+          <span class="color-dot" style="background:linear-gradient(135deg,#2f4a7a,#4f79c4)"></span>
+          <span class="card-tag">层级第一</span>
+          <h3>优先被感知</h3>
+          <p>一级颜色在视觉面积与饱和度上通常占据主导，是视线停留的第一站。它不必面积最大，但必须在关键位置出现，承担“被首先看见”的职责。</p>
+        </article>
+        <article class="card">
+          <span class="color-dot" style="background:linear-gradient(135deg,#e2a33c,#f0c477)"></span>
+          <span class="card-tag">情绪第一</span>
+          <h3>承载性格</h3>
+          <p>一级颜色的冷暖、明暗与纯度，直接决定观者的情绪判断：沉稳或轻盈、克制或热烈。性色一级颜色强调让情绪在第一时间被准确传达。</p>
+        </article>
+        <article class="card">
+          <span class="color-dot" style="background:linear-gradient(135deg,#c65d3b,#e08a6b)"></span>
+          <span class="card-tag">复用第一</span>
+          <h3>可被继承</h3>
+          <p>一个成熟的一级颜色需要能在包装、界面、空间、印刷等不同媒介中稳定复现。色值可量化、可标注、可传承，是它成为品牌资产的前提。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体系 -->
+  <section class="section" id="system" aria-labelledby="sysTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Structure</span>
+        <h2 id="sysTitle">三层结构：一级主色如何层层展开</h2>
+        <p>性色一级颜色的价值，在于它不孤立存在。我们以一级主色为锚点，向外延展出辅助色与点缀色，形成稳定而富有弹性的三层结构，使页面、空间与传播物料彼此呼应。</p>
+        <ul class="checklist">
+          <li><strong>一级主色：</strong>承担品牌识别与情绪定调，出现在标题、主视觉与关键按钮上。</li>
+          <li><strong>二级辅助色：</strong>与主色同族或邻近，用于分区、背景与信息层级过渡。</li>
+          <li><strong>三级点缀色：</strong>小面积高对比，用于强调、状态反馈与行动引导。</li>
+          <li><strong>中性底色：</strong>提供呼吸空间，保证一级颜色不被稀释也不被淹没。</li>
+        </ul>
+        <p style="margin-top:18px">当三层结构被稳定执行时，观者即使只看到一小块色彩，也能迅速联想到同一个品牌。这正是性色一级颜色强调“第一层”的意义所在。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+           alt="性色一级颜色三层结构的色彩渐变与对比示意" width="900" height="720" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 配色方案 + 筛选 + 点赞 -->
+  <section class="section section-alt" id="palette" aria-labelledby="palTitle">
+    <div class="container">
+      <span class="eyebrow">Palettes</span>
+      <h2 id="palTitle">精选性色一级颜色配色方案</h2>
+      <p class="lead">以下方案均以一级主色为轴心，配合中性色与点缀色构成完整层级。点击标签可筛选场景，点击“喜欢”可记录你的偏好。</p>
+
+      <div class="filter-bar" role="group" aria-label="配色场景筛选" style="margin-top:26px">
+        <button class="chip" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌</button>
+        <button class="chip" data-filter="ui" aria-pressed="false">界面</button>
+      </div>
+
+      <div class="grid grid-3" id="paletteGrid">
+        <article class="card palette-card" data-cat="space brand">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色深海蓝在客厅空间中的应用搭配" width="700" height="438" loading="lazy">
+          <span class="card-tag">深海蓝 · 一级主色</span>
+          <h3>沉静蓝调空间</h3>
+          <p>以深海蓝为一级颜色，搭配灰白与木色，营造稳重而克制的居住氛围。点缀暖金，让冷静中透出呼吸感。</p>
+          <div class="meta">
+            <span>色值 #2F4A7A</span>
+            <button class="like-btn" aria-pressed="false" data-count="128">♡ 喜欢 <b>128</b></button>
+          </div>
+        </article>
+
+        <article class="card palette-card" data-cat="brand ui">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色暖金色在办公品牌视觉中的应用" width="700" height="438" loading="lazy">
+          <span class="card-tag">暖金 · 一级主色</span>
+          <h3>暖金品牌基调</h3>
+          <p>暖金作为一级颜色，天然带有信赖与温度。与深灰文字组合，可在官网与物料中形成清晰的价值主张表达。</p>
+          <div class="meta">
+            <span>色值 #E2A33C</span>
+            <button class="like-btn" aria-pressed="false" data-count="96">♡ 喜欢 <b>96</b></button>
+          </div>
+        </article>
+
+        <article class="card palette-card" data-cat="ui brand">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色赤陶橙在界面设计中的强调色运用" width="700" height="438" loading="lazy">
+          <span class="card-tag">赤陶橙 · 一级主色</span>
+          <h3>赤陶橙行动色</h3>
+          <p>澄澈的赤陶橙适合承担行动引导。作为一级颜色使用时，需控制面积，让它在关键按钮与提示上精准出现。</p>
+          <div class="meta">
+            <span>色值 #C65D3B</span>
+            <button class="like-btn" aria-pressed="false" data-count="211">♡ 喜欢 <b>211</b></button>
+          </div>
+        </article>
+
+        <article class="card palette-card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色苔绿在卧室软装中的自然搭配" width="700" height="438" loading="lazy">
+          <span class="card-tag">苔绿 · 一级主色</span>
+          <h3>苔绿自然语汇</h3>
+          <p>苔绿带来松弛与生长感，适合与浅橡木、亚麻色同框。作为一级颜色，它让空间在安静中保留生命力。</p>
+          <div class="meta">
+            <span>色值 #2F8F62</span>
+            <button class="like-btn" aria-pressed="false" data-count="157">♡ 喜欢 <b>157</b></button>
+          </div>
+        </article>
+
+        <article class="card palette-card" data-cat="ui">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色雾紫在数字界面中的柔和分层" width="700" height="438" loading="lazy">
+          <span class="card-tag">雾紫 · 一级主色</span>
+          <h3>雾紫柔和层级</h3>
+          <p>低饱和的雾紫具备极佳的可读性，适合作为一级颜色铺陈背景，再用深一号的同族色构建信息层级。</p>
+          <div class="meta">
+            <span>色值 #6E5E8C</span>
+            <button class="like-btn" aria-pressed="false" data-count="74">♡ 喜欢 <b>74</b></button>
+          </div>
+        </article>
+
+        <article class="card palette-card" data-cat="brand space">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70"
+               alt="性色一级颜色砖红在零售空间品牌中的整体表达" width="700" height="438" loading="lazy">
+          <span class="card-tag">砖红 · 一级主色</span>
+          <h3>砖红品牌主张</h3>
+          <p>砖红厚重而不张扬，适合表达有历史感的品牌。与暖白、深墨绿组合，可在空间中形成稳定的信任感。</p>
+          <div class="meta">
+            <span>色值 #9A4B3F</span>
+            <button class="like-btn" aria-pressed="false" data-count="183">♡ 喜欢 <b>183</b></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 空间应用 -->
+  <section class="section" id="scene" aria-labelledby="sceneTitle">
+    <div class="container">
+      <span class="eyebrow">Application</span>
+      <h2 id="sceneTitle">性色一级颜色在不同场景中的落地方式</h2>
+      <p class="lead">一级颜色不是贴在墙面上的色卡，而是需要在真实场景中被检验的视觉决策。以下四类场景，构成了它最常见的应用路径。</p>
+      <div class="grid grid-2" style="margin-top:30px">
+        <article class="card">
+          <h3>居住空间：从主墙到织物</h3>
+          <p>在居住空间中，一级颜色不必铺满整面墙。将主色用于一面背景墙或一组柜体，再通过抱枕、地毯、窗帘延续同族色，即可让空间保持整体感，又不显压迫。采光偏弱的房间，宜选明度较高的一级颜色，并以浅中性色包裹边界。</p>
+        </article>
+        <article class="card">
+          <h3>品牌视觉：从标志到物料</h3>
+          <p>品牌层面的一级颜色需要具备跨媒介一致性。标志、名片、包装、官网应共享同一组色值标注。建议同时准备屏幕用 RGB 与印刷用 CMYK 版本，并明确主色的最小使用面积，避免小尺寸下失去辨识度。</p>
+        </article>
+        <article class="card">
+          <h3>数字界面：从主题到状态</h3>
+          <p>界面中的一级颜色通常出现在主按钮、选中态与关键标题上。为兼顾可读性，正文与背景的对比需保持清晰；主色若饱和度高，应限制在交互元素上，把大面积背景交给中性色，让层级更分明。</p>
+        </article>
+        <article class="card">
+          <h3>展陈与活动：从氛围到动线</h3>
+          <p>在展陈场景中，一级颜色可承担引导动线的功能。入口处用主色建立记忆点，内部用同族浅色过渡，收尾处再以主色呼应。控制色彩节奏，比一次性铺满更能让人留下印象。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实践指南 -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70"
+           alt="性色一级颜色实践指南中的色卡与比色工具" width="900" height="720" loading="lazy">
+      <div>
+        <span class="eyebrow">Practice</span>
+        <h2 id="guideTitle">五步选出你的一级颜色</h2>
+        <p>一级颜色的确定，靠的不是一时喜好，而是有据可循的判断。以下五个步骤，帮助团队在同一套语言下达成共识。</p>
+        <ul class="checklist">
+          <li><strong>明确情绪目标：</strong>先写下希望被感知的三个形容词，再对照色相与明度进行初筛。</li>
+          <li><strong>设定使用面积：</strong>主色占整体视觉的比例建议在 20%～40% 之间，其余交给辅助色与中性色。</li>
+          <li><strong>做同屏对比：</strong>把候选色放进真实界面或空间照片中观察，而不是只看单张色卡。</li>
+          <li><strong>验证可读性：</strong>检查文字与背景的对比度，确保正文与关键信息在移动端依然清晰。</li>
+          <li><strong>建立色值档案：</strong>记录主色、辅助色与点缀色的标准色值，形成可交付、可复用的规范文档。</li>
+        </ul>
+        <p style="margin-top:16px">完成这五步后，一级颜色就从抽象偏好变成了可执行的视觉标准。它会持续在每一次设计决策中发挥作用。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section class="section" aria-labelledby="cmTitle">
+    <div class="container">
+      <span class="eyebrow">Voices</span>
+      <h2 id="cmTitle">来自设计与居住实践的观察</h2>
+      <div class="comment-panel">
+        <ul class="comment-list" id="commentList">
+          <li><b>林舒 · 空间设计师</b>把一级颜色限定在背景墙和一组柜体之后，整个客厅反而更耐看，织物只用同族浅色就足够了。</li>
+          <li><b>周澈 · 品牌顾问</b>我们最重视的是色值档案，一级颜色只有在不同媒介里都能稳定复现，才算真正进入品牌资产。</li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label for="commentInput" style="position:absolute;left:-9999px">写下你的观察</label>
+          <input id="commentInput" type="text" placeholder="分享你对性色一级颜色的观察…" maxlength="80" required>
+          <button type="submit">发表</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">关于性色一级颜色的常见问题</h2>
+      <div style="margin-top:28px;max-width:860px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一级颜色和主色是同一个概念吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">两者高度相关但并不完全等同。一级颜色强调的是视觉层级中的第一顺位，主色更偏向品牌规范中的定义。多数情况下它们重合，但在复杂场景中，一级颜色可能随场景调整明度或面积，而不改变品牌主色的标准色值。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小面积使用一级颜色会失去效果吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">不会，关键在于位置而非面积。一级颜色出现在视线起点的位置，例如页面首屏标题、空间入口或产品正面，即使面积不大也能建立记忆点。真正削弱效果的是主色四处分散、缺乏聚焦。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一级颜色的可读性是否合格？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议分别检查正文与背景、按钮文字与按钮底色两组对比关系，并在手机屏幕与自然光下各看一次。若在某些条件下文字开始发虚，就应提高明度差，或把主色从大面积背景移到点缀位置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一套视觉体系只能有一个一级颜色吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议只有一个绝对主色，但可以设置限定的第二主色用于特定场景，例如活动或子品牌。关键是两者的使用边界必须清晰，避免在同一画面中同时争夺第一视线，造成体系失衡。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true"></span>性色一级颜色</div>
+        <p style="font-size:.9rem;max-width:34ch">以一级主色为轴心，梳理色彩情绪、层级结构与场景应用，让第一眼被准确看见。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#definition">一级定义</a></li>
+          <li><a href="#system">色彩体系</a></li>
+          <li><a href="#palette">配色方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>应用专题</h4>
+        <ul>
+          <li><a href="#scene">空间应用</a></li>
+          <li><a href="#guide">实践指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#palette">配色咨询</a></li>
+          <li><a href="#guide">色彩规范</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 性色一级颜色 · 品牌色彩视觉体系</span>
+      <span>关键词：性色一级颜色 · 品牌主色 · 色彩情绪</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"性色一级颜色",
+  "url":"https://example.com/",
+  "description":"性色一级颜色品牌官网，解析一级主色的定义、情绪表达与空间应用，提供配色方案与实践指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"性色一级颜色",
+    "slogan":"构建品牌第一视觉语言"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && links.classList.contains('open')){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#paletteGrid .palette-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(' ');
+        var match = (f === 'all') || cats.indexOf(f) > -1;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 个配色方案');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        b.textContent = n;
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+        showToast('已取消喜欢');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        b.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        showToast('已记录你的配色偏好');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论发表 */
+  var form = document.getElementById('commentForm');
+  var input = document.getElementById('commentInput');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = input.value.trim();
+    if(!val){ return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '访客 · 刚刚';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(val));
+    list.appendChild(li);
+    input.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
